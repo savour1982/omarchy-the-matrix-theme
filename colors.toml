@@ -1,0 +1,32 @@
+# The Matrix: 1999 CRT phosphor & cyberpunk hacker palette
+mode = "dark"
+
+accent = "#26e86c"
+selection = "#183322"
+muted = "#3a6b4b"
+
+background = "#080f0a"
+dark_background = "#060b08"
+darker_background = "#040806"
+lighter_background = "#111f16"
+
+foreground = "#d4f2dc"
+dark_foreground = "#639674"
+light_foreground = "#a8d8b6"
+bright_foreground = "#ecfff1"
+
+red = "#e05a5a"
+yellow = "#b8e04a"
+orange = "#d99b38"
+green = "#26e86c"
+cyan = "#2bd9a8"
+blue = "#52a8ad"
+magenta = "#948ad9"
+brown = "#7c8f5e"
+
+bright_red = "#f58787"
+bright_yellow = "#d9f584"
+bright_green = "#6dff9e"
+bright_cyan = "#7ef5d2"
+bright_blue = "#82cfd4"
+bright_magenta = "#b8b0f0"
